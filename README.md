@@ -1,5 +1,7 @@
 # unftp-sbe-fatfs
 
+[![Ko-fi](https://img.shields.io/badge/donate-ko--fi-red)](https://ko-fi.com/hannesdejager)
+
 A storage backend for [libunftp](https://github.com/Cloudinvoke/libunftp) that provides read-only access to FAT filesystem images.
 
 While feeling nostalgic I implemented this storage backend for the libunftp FTP server library, allowing you to serve
